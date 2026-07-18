@@ -21,7 +21,7 @@ const connection = mysql.createConnection({
     host: 'c237-marlina-mysql.mysql.database.azure.com',
     user: 'c237_014',
     password: 'c237014@2026!',
-    database: 'c237_014_team1_supermarketdb',
+    database: 'c237_014_team0_supermarketdb',
     ssl: {
         rejectUnauthorized: false
     }
